@@ -6,6 +6,7 @@ Themes are written in the CSS language. The whole UI uses CSS variables for colo
     --theme-author: Yamka;
     
     --red:          linear-gradient(90deg, #f31c00, #eb3700);
+    --red-color:    #f31c00;
     --red-trans:    #f31c0090;
     --yellow:       linear-gradient(90deg, #e2df0e, #bae718);
     --yellow-trans: #e2df0e90;
@@ -33,7 +34,8 @@ Themes are written in the CSS language. The whole UI uses CSS variables for colo
 
 Variables used for theming:
   - `theme-name` and `theme-author`: fill in whatever you want! It'll show up in the UI under `User Settings -> Appearance`.
-  - `red`, `yellow`, `green`: any color or gradient that are assumed to be the corresponding color
+  - `red`, `yellow`, `green`: any color or gradient that is assumed to be the corresponding color
+  - `red-color`: any color that is assumed to be red. Note that unlike `red` this variable must be a color, not a gradient.
   - `red-trans`, `yellow-trans`, `green-trans`: translucent versions of the corresponding colors. It's very important that they're colors, not gradients.
   - `rainbow-grad`: the red-to-orange Yamka brand gradient
   - `background`: primary background color
