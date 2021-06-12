@@ -52,7 +52,7 @@ Every aspect of the UI can be changed. Just write CSS rules in your theme file! 
   2. run the app, open DevTools by pressing `Ctrl+Shift+I` and examine class names, IDs and the DOM structure of the particular part of the UI you want to change.
 
 For example, the following rule will make group icons on the main screen rectangular:
-```
+```css
 .group-panel > :nth-child(1) > img {
     border-radius: 0px;
 }
