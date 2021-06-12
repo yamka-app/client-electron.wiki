@@ -33,14 +33,14 @@ Themes are written in the CSS language. The whole UI uses CSS variables for colo
 Let's explain some of the variables:
   - `theme-name` and `theme-author`: fill in whatever you want! It'll show up in the UI.
   - `red`, `yellow`, `green`: any color or gradient that are assumed to be the corresponding color
-  - `red-trans`, `yellow-trans`, `green-trans`: translucent versions of the corresponding colors. It's very important that they're a color, not a gradient.
+  - `red-trans`, `yellow-trans`, `green-trans`: translucent versions of the corresponding colors. It's very important that they're colors, not gradients.
   - `rainbow-grad`: the red-to-orange Yamka brand gradient
   - `background`: primary background color
   - `background-trans`: translucent version of the primary background color
   - `bg-2`, `bg-3`: secondary and tertiary background colors
   - `red-foreground`, `yellow-foregound`, `green-foreground`: the color used for text rendered on top of the corresponding color as background
-  - `foreground`, `foreground-1`, `foreground-2`: primary, secondary and tertiary background colors
+  - `foreground`, `foreground-1`, `foreground-2`: primary, secondary and tertiary foreground colors
   - `shadow`: shadow used around UI elements
   - `darken-icon`: by how much should white icons in the UI be darkened?
 
-To load the theme, save it in a `.css` file wherever, then go to User Settings -> Appearance -> Load custom theme
+To load the theme, save it in a `.css` file wherever, then go to `User Settings -> Appearance -> Load custom theme`
