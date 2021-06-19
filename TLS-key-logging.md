@@ -1,0 +1,5 @@
+TLS key logging is a feature of the client that allows you to sniff every bit of traffic that it sends to and receives from the back end for troubleshooting or reverse-engineering the protocol because I'm too lazy and there are no official docs (yet!). When enabled in `User Settings -> Developers` it logs keys to the file specified by the `SSLKEYLOGFILE` environment variable in the standard SSL key log format.
+
+To make use of this file, open your favorite packet analyzer that supports TLS decoding and decryption (e.g. Wireshark) and specify that file.  This option is accessible in Wireshark under `Edit -> Preferences -> Protocols -> TLS -> (Pre)-Master-Secret log filename`.
+
+**Warning!** This option allows any user or program that has access to the key log file to decrypt your session. Information such as your passwords, tokens, e-mails, group messages and files, avatars, friends and pretty much everything except for direct messages is sent in plaintext over TLS, and thus **enabling this option is highly discouraged if you aren't planning on debugging the protocol**. You are advised to turn it off as soon as you're done.
