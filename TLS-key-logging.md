@@ -7,4 +7,6 @@ The Sweet protocol operates on the 1746th port.
 **Warning!** This option allows any user or program that has access to the key log file to decrypt your session. Information such as your passwords, tokens, e-mails, group messages and files, avatars, friends and pretty much everything except for direct messages is sent in plaintext over TLS, and thus **enabling this option is highly discouraged if you aren't planning on debugging the protocol**. You are advised to turn it off as soon as you're done.
 
 ### What if I want to decrypt voice data too?
-AES-128 Tasty keys are sent in plaintext over Sweet in a special type of packet. Tasty data is sent encrypted with this key (except for some special cases, look in the source code or wait for docs) and sent over UDP on the 1747th port.
+Tasty data is sent encrypted with a separate AES-128 key (except for some special cases, look in the source code or wait for docs) and sent over UDP on the 1747th port. This key is either:
+  - sent in plaintext in a VoiceJoin packet (for group channels);
+  - sent in plaintext over a Salty E2EE session (for direct channels). Salty keys are stored somewhere near the config file. Wait for docs or read the code and figure it out yourself.
